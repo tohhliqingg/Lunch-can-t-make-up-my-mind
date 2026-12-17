@@ -1,0 +1,29 @@
+{
+ "id": "./",
+ "name": "Tanjong Pagar lunch picker",
+ "short_name": "Lunch picker",
+ "description": "Pick a lunch spot around Tanjong Pagar.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fff7ea",
+ "theme_color": "#7d1220",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
